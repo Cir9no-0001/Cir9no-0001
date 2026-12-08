@@ -1,9 +1,16 @@
-# About Me
+# Hi, I'm Stanley
 
-I'm a Systems Design Engineering student at the University of Waterloo. I build and experiment across software, networking, infrastructure, automation, and embedded systems, with an emphasis on understanding how the pieces work together from first principles.
+Systems Design Engineering @ University of Waterloo. I build automation tools and like understanding how software, networks, and infrastructure fit together.
 
-If you want to reach out or just wanna see a more complete overview of my projects and technical work:
+**Looking for:** Summer 2027 co-op in IT, automation, software, or cybersecurity
 
-**-> [Visit my Portfolio Website](https://cir9no-0001.github.io/engineering-portfolio/)**
+### What I'm working on
+- **[CodeAtlas](https://github.com/Cir9no-0001/CodeAtlas)**: automated LeetCode → GitHub sync with GitHub Actions, a Chrome extension, and a FastAPI backend
+- **[Katharsis](https://github.com/Cir9no-0001/Katharsis)**: Playwright/CDP browser automation (v2 rebuild in progress)
+- Studying for the **CCNA**
 
-While you're at it, check out my projects and drop a star if you like it
+### Tools
+Python · JavaScript · C++ · HTML/CSS · FastAPI · Playwright · GitHub Actions · Git · Active Directory · Networking
+
+### Contact
+[Portfolio](https://cir9no-0001.github.io/engineering-portfolio/) · [LinkedIn](https://www.linkedin.com/in/stanleychen9/) · stanleycworkmail@gmail.com
